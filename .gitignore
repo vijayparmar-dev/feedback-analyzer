@@ -1,0 +1,5 @@
+.env
+feedback.db
+.venv/
+__pycache__/
+*.pyc
